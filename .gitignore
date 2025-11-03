@@ -1,0 +1,16 @@
+# Python Virtual Environment
+venv/
+
+# ROS 2 Workspace Generated Files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Patient Data (Privacy & Cleanliness)
+patient_database/
+face_data/
+
+# Python cache files
+__pycache__/
+*.pyc
+

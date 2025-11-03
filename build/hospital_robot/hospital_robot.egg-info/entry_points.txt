@@ -1,0 +1,5 @@
+[console_scripts]
+face_recognizer = hospital_robot.face_recognition_node:main
+robot_manager = hospital_robot.robot_manager_node:main
+vitals_monitor = hospital_robot.vitals_monitor_node:main
+
